@@ -3,7 +3,7 @@
   python3 sfx.py <seconds> <out.wav> '<events json>'
   events: [["pop",1.0],["tick_every",0.5,0,13],["buzz",13.0],["ping",13.05],["whoosh",17.35]]
   kinds: pop (bubble/thought appears), ping (notification), buzz (phone vibrate), whoosh (scene change),
-         tick (single clock tick), knock (3 door knocks), tick_every <step> <from> <to>"""
+         tick (single clock tick), knock (3 door knocks), tick_every <step> <from> <to>, rain <from> <to>"""
 import sys, json, wave, numpy as np
 sr = 44100
 
@@ -27,12 +27,15 @@ def render(seconds, events):
     def knock(t0):
         for k in range(3):
             t = T(0.12); add(t0 + k * 0.22, 0.5 * np.sin(2 * np.pi * 110 * t) * np.exp(-t * 45) + 0.15 * rng.standard_normal(len(t)) * np.exp(-t * 120))
-    K = dict(knock=knock, pop=pop, tick=tick, buzz=buzz, ping=ping, whoosh=whoosh)
+    def rain(t0, t1):   # soft filtered-noise rain bed between t0 and t1
+        t = T(t1 - t0); env = np.minimum(1, np.minimum(t / 0.8, (t1 - t0 - t) / 1.2))
+        add(t0, np.convolve(rng.standard_normal(len(t)), np.ones(6) / 6, 'same') * 0.05 * env)
+    K = dict(rain=rain, knock=knock, pop=pop, tick=tick, buzz=buzz, ping=ping, whoosh=whoosh)
     for e in events:
         if e[0] == 'tick_every':
             step, a, b = e[1:]; x = a
             while x < b: tick(x); x += step
-        else: K[e[0]](e[1])
+        else: K[e[0]](*e[1:])
     return out
 
 if __name__ == '__main__':
