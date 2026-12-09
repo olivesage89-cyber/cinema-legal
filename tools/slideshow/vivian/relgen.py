@@ -20,7 +20,7 @@ W=os.path.abspath(sys.argv[2]); os.makedirs(W,exist_ok=True); os.chdir(W)
 for l in open(os.environ['HF_KEY_FILE']):
     if l.startswith('HF_KEY='): H={'Authorization':'Key '+l.strip().split('=',1)[1]}
 STYLE=("lazy low-angle front-camera selfie taken from below, too close, only her eyes, brows and hair at the very bottom edge of the frame, "
-       "cut off at the nose, she looks up past the camera, the top three quarters of the frame is empty background, flat natural light, "
+       "cut off at the nose, she looks up past the camera, the plain background fills most of the photo above her head, flat natural light, "
        "grainy iPhone front camera photo, soft focus, slight noise, unedited, no makeup, freckles, messy brown hair, not posed, phone not visible")
 if sys.argv[1]=='mirror': STYLE="casual mirror selfie, she holds her phone in front of her chest, ordinary messy bedroom, flat dull daylight, unedited real iPhone photo"
 r=httpx.post(B+'/v1/text2image/soul',headers=H,json={'params':{'prompt':sys.argv[3]+', '+STYLE,'width_and_height':'1152x2048','quality':'1080p','batch_size':4,'custom_reference_id':CR,'custom_reference_strength':1,'enhance_prompt':False}},timeout=60)
