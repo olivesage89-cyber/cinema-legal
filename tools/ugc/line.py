@@ -21,7 +21,7 @@ never mocking God/the Bible/church, never a specific church day, no hashtags, no
 NOT about dating, crushes, a future husband/wife, being single or romance — this is about faith, friendship and community.
 Original — never copy known creators' lines. Not these already-used lines:
 """ + used + "\nGive 8 different lines, one per line, no labels or numbers, nothing else. Plain words a real 21-year-old would post — no clever poetic metaphors."
-body = {"model": "gpt-5", "input": prompt}
+body = {"model": os.environ.get("OPENAI_MODEL", "gpt-5.5"), "input": prompt}  # gpt-5 was retired (404 model_not_found)
 r = urllib.request.Request('https://api.openai.com/v1/responses', data=json.dumps(body).encode(),
                            headers={'Authorization': 'Bearer ' + k, 'Content-Type': 'application/json'})
 d = json.load(urllib.request.urlopen(r, timeout=180))
