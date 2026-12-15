@@ -1,0 +1,184 @@
+[
+ {
+  "question": "who fell asleep during Paul's sermon and fell out of a window?",
+  "book": "Acts",
+  "chapter": 20,
+  "verses": [
+   9
+  ],
+  "ref": "Acts 20:9",
+  "answer": "Eutychus. he fell 3 floors."
+ },
+ {
+  "question": "what happened when a dead man touched Elisha's bones?",
+  "book": "2 Kings",
+  "chapter": 13,
+  "verses": [
+   21
+  ],
+  "ref": "2 Kings 13:21",
+  "answer": "he came back to life."
+ },
+ {
+  "question": "which judge was left-handed and hid a dagger on his thigh?",
+  "book": "Judges",
+  "chapter": 3,
+  "verses": [
+   15,
+   16
+  ],
+  "ref": "Judges 3:15-16",
+  "answer": "Ehud."
+ },
+ {
+  "question": "what did Elisha make float on water?",
+  "book": "2 Kings",
+  "chapter": 6,
+  "verses": [
+   6
+  ],
+  "ref": "2 Kings 6:6",
+  "answer": "an iron axe head."
+ },
+ {
+  "question": "how old was Methuselah when he died?",
+  "book": "Genesis",
+  "chapter": 5,
+  "verses": [
+   27
+  ],
+  "ref": "Genesis 5:27",
+  "answer": "969 years old."
+ },
+ {
+  "question": "who had six fingers on each hand?",
+  "book": "2 Samuel",
+  "chapter": 21,
+  "verses": [
+   20
+  ],
+  "ref": "2 Samuel 21:20",
+  "answer": "a giant from Gath."
+ },
+ {
+  "question": "whose hand dried up when he pointed at a prophet?",
+  "book": "1 Kings",
+  "chapter": 13,
+  "verses": [
+   4
+  ],
+  "ref": "1 Kings 13:4",
+  "answer": "King Jeroboam."
+ },
+ {
+  "question": "what killed King Herod after he took God's glory?",
+  "book": "Acts",
+  "chapter": 12,
+  "verses": [
+   23
+  ],
+  "ref": "Acts 12:23",
+  "answer": "worms. he was eaten of worms."
+ },
+ {
+  "question": "what did God send to eat Jonah's shade plant?",
+  "book": "Jonah",
+  "chapter": 4,
+  "verses": [
+   7
+  ],
+  "ref": "Jonah 4:7",
+  "answer": "a worm."
+ },
+ {
+  "question": "who was hanged on the gallows he built for someone else?",
+  "book": "Esther",
+  "chapter": 7,
+  "verses": [
+   10
+  ],
+  "ref": "Esther 7:10",
+  "answer": "Haman."
+ },
+ {
+  "question": "what happened to the youths who mocked Elisha's bald head?",
+  "book": "2 Kings",
+  "chapter": 2,
+  "verses": [
+   23,
+   24
+  ],
+  "ref": "2 Kings 2:23-24",
+  "answer": "two bears came out of the woods."
+ },
+ {
+  "question": "who dropped dead right after lying to Peter?",
+  "book": "Acts",
+  "chapter": 5,
+  "verses": [
+   5
+  ],
+  "ref": "Acts 5:5",
+  "answer": "Ananias."
+ },
+ {
+  "question": "who killed a lion in a pit on a snowy day?",
+  "book": "2 Samuel",
+  "chapter": 23,
+  "verses": [
+   20
+  ],
+  "ref": "2 Samuel 23:20",
+  "answer": "Benaiah."
+ },
+ {
+  "question": "what did Jael drive through Sisera's head?",
+  "book": "Judges",
+  "chapter": 4,
+  "verses": [
+   21
+  ],
+  "ref": "Judges 4:21",
+  "answer": "a tent peg."
+ },
+ {
+  "question": "who was so tall his bed was 9 cubits long?",
+  "book": "Deuteronomy",
+  "chapter": 3,
+  "verses": [
+   11
+  ],
+  "ref": "Deuteronomy 3:11",
+  "answer": "Og, king of Bashan."
+ },
+ {
+  "question": "which king saw a hand writing on the wall?",
+  "book": "Daniel",
+  "chapter": 5,
+  "verses": [
+   5
+  ],
+  "ref": "Daniel 5:5",
+  "answer": "Belshazzar."
+ },
+ {
+  "question": "who walked with God and then was not, for God took him?",
+  "book": "Genesis",
+  "chapter": 5,
+  "verses": [
+   24
+  ],
+  "ref": "Genesis 5:24",
+  "answer": "Enoch."
+ },
+ {
+  "question": "how many men did Samson kill with a donkey's jawbone?",
+  "book": "Judges",
+  "chapter": 15,
+  "verses": [
+   15
+  ],
+  "ref": "Judges 15:15",
+  "answer": "a thousand men."
+ }
+]
