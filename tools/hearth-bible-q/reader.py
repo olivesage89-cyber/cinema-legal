@@ -8,8 +8,10 @@ highlighted verse(s).
 import json
 from PIL import Image, ImageDraw, ImageFont
 
-KJV = '/mnt/user-data/uploads/sage/Claude/Projects/Hearth/Hearth/kjv.json'
-SHARED = '/mnt/user-data/uploads/sage/Claude/Projects/Hearth/Shared/'
+import os
+A = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets') + '/'
+KJV = A + 'kjv.json'
+SHARED = A
 PIX = ImageFont.truetype(SHARED + 'PixelifySans.ttf', 42, layout_engine=ImageFont.Layout.BASIC)  # BASIC: no 'fi' ligature (font lacks it)
 SILK = ImageFont.truetype(SHARED + 'Silkscreen-Regular.ttf', 34)
 SILK_S = ImageFont.truetype(SHARED + 'Silkscreen-Regular.ttf', 18)
@@ -50,7 +52,7 @@ def render(book, chapter, start=None, highlight=(), title=None, lead=420):
         start = highlight[0] if highlight else 1
         while start > 1 and sum(height(md, verses[i - 1]) for i in range(start - 1, highlight[0])) <= lead:
             start -= 1
-    im = Image.open('/home/claude/hearth/3-reader.png').convert('RGB')
+    im = Image.open(A + '3-reader.png').convert('RGB')
     d = ImageDraw.Draw(im)
 
     # header pill + verse count
@@ -88,7 +90,7 @@ def render(book, chapter, start=None, highlight=(), title=None, lead=420):
 
     # soft fade into the tab bar, like the app
     im = im.convert('RGB'); px = im.load()
-    orig = Image.open('/home/claude/hearth/3-reader.png').convert('RGB').load()
+    orig = Image.open(A + '3-reader.png').convert('RGB').load()
     for yy in range(2150, BOTTOM + 1):
         a = ((yy - 2150) / (BOTTOM - 2150)) ** 1.5
         for xx in range(240, 950):
@@ -103,6 +105,6 @@ def _clip(layer):
     return out
 
 if __name__ == '__main__':
-    import sys
-    img, box = render('Acts', 20, highlight=[9])
-    img.save('/tmp/reader_test.png'); print(box)
+    import sys   # python3 reader.py "2 Kings" 13 21 out.png
+    img, box = render(sys.argv[1], int(sys.argv[2]), highlight=[int(v) for v in sys.argv[3].split(',')])
+    img.save(sys.argv[4]); print(box)

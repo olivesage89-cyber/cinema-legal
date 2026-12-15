@@ -2,9 +2,11 @@ import random, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps, ImageChops
 random.seed(7)
 W,H=1080,1920
-ST='/mnt/user-data/uploads/sage/'
-HAND='/tmp/node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff'
-BOLD='/usr/share/fonts/opentype/inter/Inter-Bold.otf'
+import os
+A=os.path.join(os.path.dirname(os.path.abspath(__file__)),'assets')+'/'
+ST=os.environ.get('STICKERS','/mnt/user-data/uploads/sage/').rstrip('/')+'/'   # folder holding "Arrows sticker/" (staged from the Mac)
+HAND=A+'caveat-latin-700-normal.woff'
+BOLD=A+'Inter-Bold.otf'
 def paper(tone=(244,238,226)):
     n=np.random.default_rng(3).normal(0,6,(H,W,1)).astype(np.int16)
     a=np.clip(np.array(tone,dtype=np.int16)[None,None,:]+n,0,255).astype(np.uint8)
@@ -61,15 +63,20 @@ def note(text,w=760,size=66,fill=(255,247,170)):
 
 import json, sys
 from reader import render
-S = json.load(open(sys.argv[1])) if len(sys.argv) > 1 else {
-  "question": "what was in the beginning with God?", "book": "John", "chapter": 1, "verses": [1],
-  "ref": "John 1:1", "answer": "the Word was there first.", "after": "me after John 1"}
-OUT = sys.argv[2] if len(sys.argv) > 2 else '.'
+S = json.load(open(sys.argv[1]))
+OUT = sys.argv[2]
+PH = S.get('photos_dir', OUT)
+def img(k, default):   # generated photo if present, else the stock fallback
+    p = os.path.join(PH, k + '.jpg')
+    return p if os.path.exists(p) else A + default
+CAP = {'hook': 'me at 3am "just one more video"', 'q1': 'me trying to remember', 'q2': 'the friend who "reads daily"',
+       'after': 'me after ' + S['book'] + ' ' + str(S['chapter'])}
+CAP.update(S.get('captions', {}))
 import os; os.makedirs(OUT, exist_ok=True)
 # ---------- slide 1: hook ----------
 c=paper()
 place(c,shadowed(note("if you can't answer this question, you shouldn't be on your phone",820,74),2),540,400)
-place(c,shadowed(polaroid('m1.png',640,640,'me at 3am "just one more video"'),-5),520,1180)
+place(c,shadowed(polaroid(img('hook','m1.png'),640,640,CAP['hook']),-5),520,1180)
 tape(c,500,820,-8)
 sticker(c,'Arrows sticker/Asset 2.png',930,760,170,12)
 sticker(c,'Arrows sticker/Asset 26.png',900,1650,170,-150)
@@ -79,31 +86,31 @@ c.convert('RGB').save(f'{OUT}/c1.jpg',quality=92)
 c=paper((236,231,222))
 place(c,shadowed(note(S["question"],860,84,(255,255,255)),-2),540,330)
 write(c,"(answer on the next slide)",540,560,48,color=(90,80,70))
-place(c,shadowed(polaroid('m2.png',470,470,'me trying to remember'),-7),320,940)
-place(c,shadowed(polaroid('m3.png',430,430,'the friend who "reads daily"'),6),740,1560)
+place(c,shadowed(polaroid(img('q1','m2.png'),470,470,CAP['q1']),-7),320,940)
+place(c,shadowed(polaroid(img('q2','m3.png'),430,430,CAP['q2']),6),740,1560)
 tape(c,310,630,-12,150); tape(c,750,1270,10,150)
 sticker(c,'Arrows sticker/Asset 8.png',900,760,160,15)
 c.convert('RGB').save(f'{OUT}/c2.jpg',quality=92)
 
 # ---------- slide 3: answer in Hearth ----------
 c=paper()
-sc,_=render(S["book"],S["chapter"],highlight=S["verses"])
+sc,_=render(S["book"],S["chapter"],highlight=S["verses"],lead=S.get("lead",180))
 sc=sc.crop((110,470,1100,2560))
 mk=Image.new('L',sc.size,0); ImageDraw.Draw(mk).rounded_rectangle((0,0,sc.width,sc.height),radius=70,fill=255)
 sc=sc.convert('RGBA'); sc.putalpha(mk)
 sc=sc.resize((int(sc.width*0.68),int(sc.height*0.68)),Image.LANCZOS)
 place(c,shadowed(sc,3),580,1020)
 tape(c,580,300,4,220)
-write(c,S["ref"],250,190,110,color=(200,60,40))
+write(c,S["ref"],80,190,110,center=False,color=(200,60,40))
 sticker(c,'Arrows sticker/Asset 14.png',140,700,190,-10,tint=(200,60,40))
 write(c,S["answer"],540,1760,64,color=(35,30,28))
-place(c,shadowed(polaroid('m4.png',300,300,S['after']),-8),880,1430)
+place(c,shadowed(polaroid(img('after','m4.png'),300,300,CAP['after']),-8),880,1430)
 tape(c,870,1205,-10,120)
 c.convert('RGB').save(f'{OUT}/c3.jpg',quality=92)
 
 # ---------- slide 4: Hearth ----------
 c=paper((236,231,222))
-lk=Image.open('0-lock.png').convert('RGB').crop((0,0,1206,2622))
+lk=Image.open(A+'0-lock.png').convert('RGB').crop((0,0,1206,2622))
 lk=lk.resize((int(lk.width*0.56),int(lk.height*0.56)),Image.LANCZOS).convert('RGBA')
 mk=Image.new('L',lk.size,0); ImageDraw.Draw(mk).rounded_rectangle((0,0,lk.width,lk.height),radius=50,fill=255); lk.putalpha(mk)
 place(c,shadowed(lk,-4),610,1030)
