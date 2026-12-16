@@ -6,9 +6,10 @@ Writes <outdir>/<key>.jpg (keys: hook, q1, q2, after). Key file: HF_KEY_FILE. Ne
 import json, os, sys, time, urllib.request, concurrent.futures as cf
 
 API = 'https://platform.higgsfield.ai'
-STYLE = (" Candid amateur iPhone photo, a real young adult in their early 20s, funny exaggerated meme-style reaction face, "
-         "looks like a viral reaction meme, natural indoor light or phone flash, slightly messy real room, "
-         "face clearly visible and centered, square-friendly framing, realistic skin, no text, no captions, no logos, no watermark.")
+STYLE = (" Looks like a screenshot from a random low-quality front-camera phone video that became a viral reaction meme: "
+         "an ordinary adult (18-30), TIGHT close-up, face fills most of the frame, slightly blurry, compressed, grainy, flat indoor light "
+         "or car-seat daylight, unflattering real camera angle, very exaggerated relatable expression. Must look like a real person, not a model, "
+         "not polished, not cinematic. No text, no captions, no watermark, no logos.")
 
 
 def key():

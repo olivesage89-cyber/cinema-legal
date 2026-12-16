@@ -1,9 +1,22 @@
-{"question": "what happened when a dead man touched Elisha's bones?",
- "book": "2 Kings", "chapter": 13, "verses": [21], "ref": "2 Kings 13:21",
+{
+ "question": "what happened when a dead man touched Elisha's bones?",
+ "book": "2 Kings",
+ "chapter": 13,
+ "verses": [
+  21
+ ],
+ "ref": "2 Kings 13:21",
  "answer": "he came back to life.",
- "captions": {"hook": "me at 2am still scrolling", "q1": "me pretending i know", "q2": "my friend who skipped 2 Kings", "after": "me after 2 Kings 13"},
+ "captions": {
+  "hook": "me at 3am after \"one more video\"",
+  "q1": "me when someone says they read daily",
+  "q2": "my friend acting like he knows",
+  "after": "me after 2 Kings 13"
+ },
  "photos": {
-  "hook": "a guy lying in bed in the dark at 2am, face lit blue by his phone, eyes wide and tired, blanket pulled up",
-  "q1": "a young woman squinting and nodding slowly with fake confidence, one finger raised like she is about to answer, sitting on a couch",
-  "q2": "a young man frozen with a nervous awkward smile, eyes looking sideways, sweating, holding a closed Bible upside down",
-  "after": "a young woman with her mouth wide open in shock, both hands on her cheeks, an open Bible on her lap, sitting on her bed"}}
+  "hook": "a guy in bed late at night, face lit by his phone, eyes half closed and red, dead inside stare, looks like he hasn't slept in days",
+  "q1": "a young woman giving a slow suspicious side-eye with her lips pressed together, sitting in a car seat, judging hard",
+  "q2": "a young man pressing his lips together trying not to laugh, eyes squeezed, cheeks puffed, about to break",
+  "after": "a young man with both hands on his head, eyes bulging, mouth wide open in total shock, standing in a kitchen"
+ }
+}
