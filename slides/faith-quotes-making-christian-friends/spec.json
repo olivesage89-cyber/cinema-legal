@@ -1,0 +1,62 @@
+{
+ "topic": "what nobody tells you about making Christian friends",
+ "slides": [
+  {
+   "photo": "two young women friends walking along a grassy mountain ridge trail at sunrise, seen from behind, layered hazy blue valleys below, huge pale pink sky",
+   "text": [
+    "what nobody tells you about",
+    "making Christian friends"
+   ],
+   "y": 300,
+   "size": 52
+  },
+  {
+   "photo": "a young woman sitting alone on the front steps of a small white wooden country chapel in a wide open grassy prairie, overcast, seen from far away, big grey sky",
+   "text": [
+    "you can go to a church for months",
+    "before anyone learns your name"
+   ],
+   "y": 420
+  },
+  {
+   "photo": "a young woman walking up a grassy hillside toward four friends sitting around a small campfire at dusk, seen from behind and far away, deep blue and orange sky",
+   "text": [
+    "most friendships start with",
+    "someone being a little brave"
+   ],
+   "y": 420
+  },
+  {
+   "photo": "a group of five young adult friends sharing dinner at a long wooden table in an open orchard clearing at golden hour, seen from a distance, big open warm sky above",
+   "text": [
+    "the people who feel like home",
+    "were strangers once"
+   ],
+   "y": 210
+  },
+  {
+   "photo": "a young woman walking alone on a narrow footpath across a wide open misty moor before sunrise, seen from behind, far away, dim slate blue grey sky and fog, dark moody underexposed light, a few faint pine trees low on the horizon",
+   "text": [
+    "God sees you",
+    "in the lonely part too"
+   ],
+   "y": 480
+  },
+  {
+   "photo": "a young woman sitting on an old wooden fence looking out over rolling green farmland at sunset, seen from behind, far away, big soft sky",
+   "text": [
+    "are you still looking",
+    "for your people?"
+   ],
+   "y": 480
+  }
+ ],
+ "app": {
+  "bg": 6,
+  "screen": "map",
+  "text": [
+   "find Christian friends near you",
+   "Bible Meet"
+  ]
+ }
+}
