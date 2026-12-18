@@ -46,6 +46,8 @@ def one(i, prompt, out):
             url = s['images'][0]['url']
             urllib.request.urlretrieve(url, f'{out}/p{i}.jpg')
             return i
+        if st == 'failed' and 'credit' in str(s.get('error', '')).lower():
+            sys.exit('HIGGSFIELD_OUT_OF_CREDITS: API key balance empty; use the Higgsfield connector fallback (see README)')
         if st in ('failed', 'nsfw', 'canceled'):
             raise SystemExit(f'p{i} {st}')
     raise SystemExit(f'p{i} timed out')

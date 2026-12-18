@@ -35,3 +35,9 @@ LOOK at every photo: reject anything with warped hands/bodies, extra people merg
 `python3 make.py spec.json <photodir> <outdir>` → slide1..N.jpg + contact.jpg.
 Set each slide's "y" so the text sits in EMPTY space (sky, mist, calm water), never over faces, people, or busy leaves.
 LOOK at contact.jpg and each slide at full size; move "y" and re-render until every line is easy to read.
+
+## Out of API credits (since 2026-12-17)
+If gen.py says HIGGSFIELD_OUT_OF_CREDITS, make the photos with the Higgsfield connector instead:
+mcp__Higgsfield__generate_image_batch, one request per photo slide (model "auto", use_case "people_lifestyle",
+aspect_ratio "9:16", prompt = the slide's "photo" + gen.py's STYLE text), jobs_wait until done, curl each
+result_url and save as W/p<N>.jpg (N = slide number, RGB jpg). Then continue with make.py as usual.
