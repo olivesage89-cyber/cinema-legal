@@ -75,7 +75,7 @@ CAP.update(S.get('captions', {}))
 import os; os.makedirs(OUT, exist_ok=True)
 # ---------- slide 1: hook ----------
 c=paper()
-place(c,shadowed(note("if you can't answer this Bible question, you shouldn't be on your phone",840,72),2),540,400)
+place(c,shadowed(note(S.get('hook_note',"if you can't answer this Bible question, you shouldn't be on your phone"),840,72),2),540,400)
 place(c,shadowed(polaroid(img('hook','m1.png'),640,640,CAP['hook']),-5),520,1180)
 tape(c,500,820,-8)
 sticker(c,'Arrows sticker/Asset 2.png',930,760,170,12)

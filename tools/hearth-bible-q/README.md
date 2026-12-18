@@ -39,3 +39,14 @@ Optional "lead" (px above the highlighted verse, default 180).
 LOOK at every reaction photo: real-looking person, funny clear expression, no warped hands/faces, no text, no phone
 screens showing apps. Redo bad ones. LOOK at contact.jpg + each slide: nothing cut off, polaroid not covering the
 highlighted verse, answer line on one or two lines.
+
+## Gen Z voice (user rule 2026-12-17: "use gen z heading")
+Headings sound like a Gen Z Christian posting, not a pastor: lowercase, short, slang used naturally (fr, no bc, be so fr, lowkey, ngl, bestie, 💀/😭 in titles only), never cringe-forced, never mocking God or the Bible. Always still clearly a Bible question.
+- spec "hook_note" (slide 1 sticky note), rotate/vary, e.g.:
+  "if u can't answer this Bible question put the phone down fr", "be so fr… can you answer this Bible question?",
+  "no bc if you get this Bible question wrong you're done scrolling", "ngl most christians can't answer this one",
+  "answer this Bible question or log off bestie"
+- question (slide 2): still starts "In the Bible," but casual, e.g. "In the Bible, what happened to the kids who roasted the prophet Elisha for being bald?"
+- answer line (slide 3): short + reactive, e.g. "two bears came out the woods 💀" → keep emojis OUT of slide text (fonts can't draw them): "two bears came out the woods. no warning."
+- polaroid captions: "me at 2am 'one more vid'", "me acting like i read 2 Kings", "the friend who only knows Psalm 23"
+- TikTok title: "God sent 2 bears after kids for roasting a prophet 💀", "this king got ate by worms for one sentence 😭", "bro pointed at a prophet and his hand dried up"
