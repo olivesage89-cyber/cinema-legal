@@ -46,6 +46,8 @@ def one(k, prompt, out):
         if st == 'completed':
             urllib.request.urlretrieve(s['images'][0]['url'], f'{out}/{k}.jpg')
             return k
+        if st == 'failed' and 'credit' in str(s.get('error','')).lower():
+            sys.exit('HIGGSFIELD_OUT_OF_CREDITS: the API key balance is empty (top up on cloud.higgsfield.ai, or use the Higgsfield connector generate_image_batch with model auto, use_case ugc, aspect 3:4 and save results as <key>.jpg)')
         if st in ('failed', 'nsfw', 'canceled'):
             raise SystemExit(f'{k} {st}')
     raise SystemExit(f'{k} timed out')

@@ -13,7 +13,8 @@ Approved by the user 2026-12-14 ("these are actually sick. keep this style"). Fi
    highlighted, red reference, one short answer line, and a reaction polaroid (`after`: shocked / smug / amazed).
 4. Hearth lock screen + "i can't open TikTok until i read a chapter now" + "Hearth on the App Store".
 
-## Questions (user rule: uncommon AND hard)
+## Questions (user rule: uncommon AND hard, and clearly Christian/biblical)
+- ALWAYS start the question with "In the Bible," and name who the person is ("the prophet Elisha", "King Herod", "the apostle Paul") so anyone scrolling instantly knows it's a Bible question (user rule 2026-12-17). Slide 1 note says "this Bible question".
 - Never the famous ones (Noah's ark, David & Goliath, Jonah swallowed, Adam & Eve, John 3:16, Ten Commandments, etc.).
 - Strange, surprising, specific stories most Christians have never noticed. Answer must be in ONE verse (or 2 adjacent).
 - `questions.json` is the bank. Skip any already in `slides/used.txt` ("eden HEARTH-BIBLE-Q" lines). When the bank
