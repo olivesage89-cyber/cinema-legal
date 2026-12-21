@@ -1,0 +1,61 @@
+{
+ "topic": "signs you're in the right community",
+ "slides": [
+  {
+   "photo": "a small group of four young adult friends walking together along a misty forest trail in the early morning, seen from behind at a distance, tall pine trees, soft fog and pale morning light",
+   "text": [
+    "signs you're in",
+    "the right community"
+   ],
+   "y": 960,
+   "size": 52
+  },
+  {
+   "photo": "a young woman sitting alone at the end of a long wooden pier over a calm ocean at sunrise, seen from behind, a friend walking down the pier toward her from far away, pale pink sky",
+   "text": [
+    "they notice when you're missing",
+    "and actually check on you"
+   ],
+   "y": 300
+  },
+  {
+   "photo": "three young women friends sitting on big smooth rocks beside a shallow clear creek in a quiet canyon, talking, seen from a distance, soft overcast light",
+   "text": [
+    "nobody has to pretend",
+    "they have it all together"
+   ],
+   "y": 300
+  },
+  {
+   "photo": "two young women friends walking through a sunflower field at golden hour carrying a woven picnic basket, seen from behind, warm backlight, wide open sky",
+   "text": [
+    "they show up with food",
+    "when life gets hard"
+   ],
+   "y": 300
+  },
+  {
+   "photo": "a small group of young adult friends sitting in a loose circle on a grassy hilltop at dusk, tiny in the frame, deep blue evening sky with the last orange glow on the horizon",
+   "text": [
+    "you leave feeling closer to God,",
+    "not more tired"
+   ],
+   "y": 400
+  },
+  {
+   "photo": "a young woman standing alone on a sand dune at sunset, seen from behind, tall beach grass blowing, wide soft orange sky over the sea",
+   "text": [
+    "still looking for your people?"
+   ],
+   "y": 420
+  }
+ ],
+ "app": {
+  "bg": 6,
+  "screen": "meeting",
+  "text": [
+   "this is where i found mine",
+   "Bible Meet"
+  ]
+ }
+}
