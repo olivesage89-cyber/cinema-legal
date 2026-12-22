@@ -1,0 +1,60 @@
+{
+ "topic": "green flags in a Christian guy",
+ "slides": [
+  {
+   "photo": "a young couple walking hand in hand down a quiet country road lined with tall autumn trees, seen from far behind, soft golden hour light, wide open pale sky above",
+   "text": [
+    "green flags in a Christian guy"
+   ],
+   "y": 270,
+   "size": 52
+  },
+  {
+   "photo": "a young couple sitting side by side at the end of a long wooden dock on a calm misty lake at sunrise, seen from behind at a distance, heads slightly bowed, soft pink and gold sky",
+   "text": [
+    "he prays with you,",
+    "not just for show"
+   ],
+   "y": 260
+  },
+  {
+   "photo": "a young man and young woman walking together along a rocky beach on an overcast day, small in the frame, seen from behind, grey sea and soft cloudy sky",
+   "text": [
+    "he's the same person",
+    "around his friends as he is with you"
+   ],
+   "y": 300
+  },
+  {
+   "photo": "a young couple walking at a respectful distance through a golden wheat field at golden hour, seen from behind, far away, wide warm sky",
+   "text": [
+    "he respects your boundaries",
+    "without making it weird"
+   ],
+   "y": 480
+  },
+  {
+   "photo": "a young couple sitting on a hillside of lavender fields at blue dusk, seen from behind at a distance, a small Bible on the man's lap, soft purple and peach sky",
+   "text": [
+    "he makes you want to",
+    "love God more, not less"
+   ],
+   "y": 250
+  },
+  {
+   "photo": "a young woman sitting alone on a wooden porch swing of an old farmhouse at dusk, seen from the side at a distance, looking out at open fields, warm porch light, soft evening sky",
+   "text": [
+    "still praying for someone like this?"
+   ],
+   "y": 230
+  }
+ ],
+ "app": {
+  "bg": 6,
+  "screen": "meeting",
+  "text": [
+   "this is where i found my people",
+   "Bible Meet"
+  ]
+ }
+}
