@@ -1,0 +1,61 @@
+{
+ "topic": "things my Christian friends taught me",
+ "slides": [
+  {
+   "photo": "two young women friends walking side by side along old railroad tracks through a wide prairie at golden hour, seen from behind at a distance, huge open sky",
+   "text": [
+    "things my Christian friends",
+    "taught me"
+   ],
+   "y": 560,
+   "size": 52
+  },
+  {
+   "photo": "three young women friends sitting together on round hay bales in a harvested field at sunset, seen from behind and far away, wide open sky",
+   "text": [
+    "you don't have to have it all",
+    "figured out to be loved"
+   ],
+   "y": 470
+  },
+  {
+   "photo": "two young women friends sitting on large smooth rocks at the shore of a calm alpine lake, overcast soft light, mountains and pale sky behind, seen from behind at a distance",
+   "text": [
+    "it's okay to ask for prayer",
+    "when you're not okay"
+   ],
+   "y": 300
+  },
+  {
+   "photo": "three young adult friends walking on a grassy headland path toward a white lighthouse at blue dusk, ocean behind, small in the frame, seen from behind",
+   "text": [
+    "showing up matters more",
+    "than saying the right thing"
+   ],
+   "y": 420
+  },
+  {
+   "photo": "two young women friends laughing as they walk between vineyard rows at golden hour, seen from behind and far away, warm low sun, open sky above the hills",
+   "text": [
+    "God's timing is kinder",
+    "than mine"
+   ],
+   "y": 420
+  },
+  {
+   "photo": "a young woman sitting alone on a wooden rope swing hanging from a big lone tree in an open meadow at dusk, seen from behind at a distance, soft pastel sky",
+   "text": [
+    "do you have friends like this yet?"
+   ],
+   "y": 300
+  }
+ ],
+ "app": {
+  "bg": 6,
+  "screen": "map",
+  "text": [
+   "this is where i found mine",
+   "Bible Meet"
+  ]
+ }
+}
