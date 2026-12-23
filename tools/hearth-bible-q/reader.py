@@ -58,7 +58,10 @@ def render(book, chapter, start=None, highlight=(), title=None, lead=420):
     # header pill + verse count
     d.rectangle((492, 664, 722, 734), fill=(217, 217, 210))
     name = (title or f'{book} {chapter}').upper()
-    d.text((607, 699), name, font=SILK, fill=(40, 46, 40), anchor='mm')
+    f = SILK
+    while d.textlength(name, font=f) > 214 and f.size > 18:   # long book names (2 SAMUEL 23) must fit the pill
+        f = ImageFont.truetype(f.path, f.size - 2)
+    d.text((607, 699), name, font=f, fill=(40, 46, 40), anchor='mm')
     d.rectangle((262, 815, 420, 845), fill=(54, 81, 54))
     d.text((268, 830), f'{len(verses)} VERSES', font=SILK_S, fill=(201, 201, 167), anchor='lm')
 
